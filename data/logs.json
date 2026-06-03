@@ -1,0 +1,56 @@
+[
+    {
+        "accion": "AGREGAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-03",
+        "hora": "12:58:26",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    },
+    {
+        "accion": "AGREGAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-03",
+        "hora": "13:10:39",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    },
+    {
+        "accion": "ELIMINAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-03",
+        "hora": "13:11:20",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    },
+    {
+        "accion": "AGREGAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-05",
+        "hora": "13:17:18",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    },
+    {
+        "accion": "AGREGAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-03",
+        "hora": "13:39:07",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    },
+    {
+        "accion": "AGREGAR",
+        "jugador": "king__dark.",
+        "jugadorId": "951213849049170021",
+        "fecha": "2026-06-03",
+        "hora": "13:40:51",
+        "realizadoPor": "king__dark.",
+        "realizadoPorId": "951213849049170021"
+    }
+]
